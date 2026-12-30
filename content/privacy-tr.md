@@ -1,6 +1,6 @@
 # İmanım — Gizlilik Politikası
 
-**Son güncelleme: 25 Eylül 2026**
+**Son güncelleme: 30 Aralık 2026**
 **Uygulama: İmanım (`com.imanim.app`)**
 **İletişim: abmbofficiall@gmail.com**
 
@@ -61,8 +61,8 @@ sunucusuna bağlanmıyor. Biz size bildirim gönderemeyiz.
 
 ## İnternete çıkan istekler
 
-Uygulamanın kendi sunucusu yok. Aşağıdaki istekler, ancak siz o özelliği
-kullandığınızda ve doğrudan ilgili kuruma gidiyor:
+Uygulamanın kendi sunucusu yok. Aşağıdaki istekler doğrudan ilgili kuruma
+gidiyor; güncelleme sorgusu dışındakiler ancak siz o özelliği kullandığınızda:
 
 | Nereye | Ne zaman | Ne gidiyor |
 | --- | --- | --- |
@@ -71,11 +71,13 @@ kullandığınızda ve doğrudan ilgili kuruma gidiyor:
 | `download.quranicaudio.com` | Bir sureyi indirdiğinizde | Hangi sure istendiği |
 | `backup.qurango.net` | Kur'an radyosunu açtığınızda | Hangi kanalın açıldığı |
 | `nominatim.openstreetmap.org` | Şehir aradığınızda | Yazdığınız arama metni |
+| `u.expo.dev`, `assets.eascdn.net` | Uygulama her açıldığında, yeni sürüm var mı diye | Sürüm bilgisi, telefonun türü (iOS ya da Android), kuruluma verilen rastgele bir numara; uygulama açılamadıysa hatanın metni |
 
 Bu isteklerin hepsi, internet üzerinden yapılan her istek gibi, karşı tarafa
 IP adresinizi de gösteriyor. Bu kurumların o veriyi nasıl işlediği kendi
-gizlilik politikalarına tabi. İsteklerin içine sizi tanımlayan bir bilgi
-koymuyoruz; kimlik, cihaz numarası ya da takip belirteci eklenmiyor.
+gizlilik politikalarına tabi. İsteklerin içine adınızı, konumunuzu ya da
+cihaz numaranızı koymuyoruz. Güncelleme sorgusundaki rastgele numara (Expo
+üretiyor) yalnızca güncellemelerin dağıtımı için; uygulamayı silince siliniyor.
 
 Namaz vakitleri, kıble yönü, hicri takvim, Kur'an'ın metni, mealler, dualar,
 Esma-ül Hüsna ve siyer bölümü tamamen cihazın içinde. Bunlar için hiçbir istek
@@ -83,7 +85,7 @@ Esma-ül Hüsna ve siyer bölümü tamamen cihazın içinde. Bunlar için hiçbi
 
 ## Toplamadıklarımız
 
-Uygulamada analitik aracı, kullanım ölçümü, çökme raporlayıcı, reklam ağı,
+Uygulamada analitik aracı, kullanım ölçümü, reklam ağı,
 reklam kimliği, parmak izi çıkarma ve üçüncü taraf takip kodu **yok.**
 
 Kişisel verinizi kimseye satmıyoruz, kiralamıyoruz, paylaşmıyoruz — elimizde
